@@ -1,0 +1,6 @@
+@RateLimitingPerUserAuthenticated_HostAddress = http://localhost:5096
+
+GET {{RateLimitingPerUserAuthenticated_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
